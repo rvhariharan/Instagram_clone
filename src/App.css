@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Style+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+.screen{
+    position: absolute;
+    margin: 20px;
+    width: calc(100% - 40px);
+    height: calc(100% - 40px);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-family: "Style Script", cursive;
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: white;
+    margin: 15px;
+}
+
+.menu-item {
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: white;
+    margin-left: 15px;
+    padding: 18px 0;
+}
+.menu-item-next {
+  position: relative;
+  top: 100px;
+    padding: 18px 0;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: white;
+    margin-left: 15px;
+
+}
+
+.menu-item span {
+    margin-left: 10px;
+}
+.menu-item-next span {
+    margin-left: 10px;
+}
