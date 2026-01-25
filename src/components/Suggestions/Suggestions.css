@@ -1,0 +1,104 @@
+.suggestions-container {
+    width: 320px;
+    padding: 20px 0 0 40px;
+    display: flex;
+    flex-direction: column;
+    /* Hide on smaller screens usually, but we keep it basic for now */
+}
+
+@media (max-width: 1000px) {
+    .suggestions-container {
+        display: none;
+    }
+}
+
+.suggestions-header {
+    margin-bottom: 20px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.user-profile img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    /* Pushes button to right */
+}
+
+.username {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #a8a8a8;
+}
+
+.switch-btn,
+.follow-btn {
+    border: none;
+    background: none;
+    color: #0095f6;
+    /* Instagram Blue */
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.switch-btn:hover,
+.follow-btn:hover {
+    color: #e0f1ff;
+}
+
+.suggestions-title {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.suggestions-title span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #a8a8a8;
+}
+
+.suggestions-title button {
+    border: none;
+    background: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.suggestions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links {
+    margin-top: 30px;
+}
+
+.footer-links p {
+    font-size: 12px;
+    color: #737373;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}

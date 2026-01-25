@@ -1,0 +1,36 @@
+.feed-container {
+    display: flex;
+    /* justify-content: center; */
+    width: 100%;
+    max-width: 1024px;
+    margin-left: 60px;
+    /* Moves content closer to sidebar */
+}
+
+.feed-left {
+    width: 630px;
+    max-width: 100%;
+    margin-right: 64px;
+    /* Gap between feed and suggestions */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center internal items like stories */
+}
+
+.feed-right {
+    /* Sticky sidebar logic handled in component css usually, but here fine */
+    width: 320px;
+}
+
+@media (max-width: 1000px) {
+    .feed-right {
+        display: none;
+        /* Hide via CSS or component logic */
+    }
+
+    .feed-left {
+        margin-right: 0;
+        width: 100%;
+    }
+}

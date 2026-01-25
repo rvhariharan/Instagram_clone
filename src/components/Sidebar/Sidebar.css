@@ -1,0 +1,55 @@
+.sidebar {
+    width: 245px;
+    height: 100%;
+    border-right: 1px solid #262626;
+    padding: 8px 12px 20px;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-family: "Style Script", cursive;
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: white;
+    margin: 25px 0 30px 12px;
+}
+
+.menu-items {
+    flex: 1;
+}
+
+.menu-item,
+.menu-item-next {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    margin: 4px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: 400;
+    font-size: 1rem;
+    color: white;
+}
+
+.menu-item:hover,
+.menu-item-next:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-item i,
+.menu-item-next i {
+    font-size: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.menu-item span,
+.menu-item-next span {
+    margin-left: 16px;
+    font-size: 16px;
+}
